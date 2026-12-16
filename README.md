@@ -1,4 +1,3 @@
-
 # Material de partida — Distribuidora Pampa
 
 Esto es lo que recibís al empezar el proyecto: un sistema que funciona, construido por un freelance que cobró y se fue. No es tu trabajo reescribirlo — es tu trabajo entenderlo, diagnosticar qué está mal, y llevarlo a producción.
